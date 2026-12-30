@@ -1,6 +1,6 @@
 # NGO Management System — Microfinance & Field Operations Platform
 **SE331 • Software Engineering Design Capstone Project • Fall 2026**  
-Daffodil International University (DIU) • Group No: 04 • Lab Section: C2
+Daffodil International University (DIU) 
 
 ---
 
@@ -9,8 +9,8 @@ Daffodil International University (DIU) • Group No: 04 • Lab Section: C2
 | Member | Assigned Responsibilities | Status |
 | :--- | :--- | :--- |
 | **Member 1** | **Module 1:**<br>• **Member Management**: Register, search, filter, update, toggle active/inactive<br>• **Field Officer Management**: Link field officers with members/collection groups<br><br>**Module 2:**<br>• **Savings Management**: Dedicated savings ledger for logging mandatory/voluntary deposits and withdrawals with real-time balance updates<br><br>**Module 3:**<br>• **Receipt Generation**: Digital receipt builder that instantly generates printable/downloadable PDF payment receipts upon collection | ✅ **Implemented & Verified** |
-| **Member 2** | **Module 1:**<br>• **Member Verification**: NID & photo document upload with Multer, status tracking (Pending, Verified, Rejected), preview & file deletion<br><br>**Module 2:**<br>• **Loan Management**: Application portal, financial calculations, approval & disbursement workflow, and installment tracking<br>• **Due & Overdue Management**: Automated detection engine for past-due installments, risk analysis, and real-time Defaulters list<br><br>**Module 3:**<br>• **Dashboard & Reports**: Visual analytics dashboard displaying active loans, total collections, overdue amounts, portfolio recovery rates, and exportable financial summaries (CSV & print) | ✅ **Implemented & Verified** |
-| **Member 3** | **Module 1:**<br>• **Employee Management**: CRUD operations for administrative and field staff profiles, designations & employment statuses, multi-field search & filtering, referential integrity with assignments<br><br>**Module 2:**<br>• **Installment Management**: Automated calculation and generation of repayment schedules upon loan disbursement, along with collecting and recording installment payments with receipt generation | ✅ **Implemented & Verified** |
+| **Member 1** | **Module 1:**<br>• **Member Verification**: NID & photo document upload with Multer, status tracking (Pending, Verified, Rejected), preview & file deletion<br><br>**Module 2:**<br>• **Loan Management**: Application portal, financial calculations, approval & disbursement workflow, and installment tracking<br>• **Due & Overdue Management**: Automated detection engine for past-due installments, risk analysis, and real-time Defaulters list<br><br>**Module 3:**<br>• **Dashboard & Reports**: Visual analytics dashboard displaying active loans, total collections, overdue amounts, portfolio recovery rates, and exportable financial summaries (CSV & print) | ✅ **Implemented & Verified** |
+| **Member 1** | **Module 1:**<br>• **Employee Management**: CRUD operations for administrative and field staff profiles, designations & employment statuses, multi-field search & filtering, referential integrity with assignments<br><br>**Module 2:**<br>• **Installment Management**: Automated calculation and generation of repayment schedules upon loan disbursement, along with collecting and recording installment payments with receipt generation | ✅ **Implemented & Verified** |
 
 ---
 
