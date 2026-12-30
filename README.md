@@ -4,7 +4,7 @@ Daffodil International University (DIU)
 
 ---
 
-## Group Division & Assigned Responsibilities
+## Division & Responsibilities
 
 | Member | Assigned Responsibilities | Status |
 | :--- | :--- | :--- |
